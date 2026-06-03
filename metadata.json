@@ -1,0 +1,6 @@
+{
+  "name": "Joke & Quote Generator",
+  "description": "A elegant and minimalist Joke and Quote Generator with real-time JokeAPI and ZenQuotes integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
